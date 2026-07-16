@@ -1,0 +1,26 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "liminaught",
+  "slug": "liminaught",
+  "repo": "professor-ori-liminaught",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 3,
+  "active_days": 1,
+  "first_seen": "2026-03-05T14:32:48.904000+00:00",
+  "last_seen": "2026-03-05T15:07:21.647000+00:00",
+  "top_channels": [
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 2
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/liminaught?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.542836+00:00"
+}
